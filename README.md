@@ -69,7 +69,7 @@ pnpm build
 pnpm test
 pnpm exec playwright install chromium
 pnpm test:browser
-pnpm pack --pack-destination docs/download
+pnpm pack
 ```
 
 `src/tokens.css`는 스타일 값의 출처입니다. `src/styles.css`에는 컴포넌트에 공통으로 적용되는 외형과 상태를 둡니다. `demo/`는 실제 공용 컴포넌트를 사용하는 예제이며 `docs/`로 정적 빌드됩니다. 새 컴포넌트에는 라벨, 키보드 동작, 비활성 상태, 터치·좁은 화면에서의 표시를 정의합니다.

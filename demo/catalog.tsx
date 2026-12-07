@@ -114,7 +114,7 @@ function App() {
         <section id="install" aria-labelledby="install-title">
           <h2 id="install-title">Install</h2>
           <p className="section-copy">Add the versioned package to a React app, or use the token CSS on its own.</p>
-          <Inline><a className="wds-button" href="./download/juseong-cmd-web-design-system-0.1.0.tgz" download>Download package</a><a className="wds-button" data-variant="quiet" href="https://github.com/Juseong-cmd/web-design-system#usage">Read integration guide</a></Inline>
+          <Inline><a className="wds-button" href="https://github.com/Juseong-cmd/web-design-system/releases/download/v0.1.0/juseong-cmd-web-design-system-0.1.0.tgz">Download package</a><a className="wds-button" data-variant="quiet" href="https://github.com/Juseong-cmd/web-design-system#usage">Read integration guide</a></Inline>
         </section>
       </Container>
     </main>
