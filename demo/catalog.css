@@ -1,0 +1,43 @@
+* { box-sizing: border-box; }
+html { scroll-padding-top: var(--wds-space-8); }
+body { margin: 0; background: var(--wds-canvas); color: var(--wds-text); font: var(--wds-text-lg)/var(--wds-line-body) var(--wds-font-sans); }
+a { color: var(--wds-accent); }
+a:focus-visible { outline: var(--wds-focus-width) solid var(--wds-focus); outline-offset: var(--wds-focus-offset); }
+.skip { position: absolute; inset: var(--wds-space-2) auto auto var(--wds-space-2); z-index: var(--wds-layer-toast); background: var(--wds-surface); padding: var(--wds-space-2); transform: translateY(-200%); }
+.skip:focus { transform: none; }
+.masthead { background: var(--wds-surface); border-block-end: var(--wds-border-width) solid var(--wds-border); }
+.masthead-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--wds-space-3) var(--wds-space-6); min-block-size: var(--wds-space-16); padding-block: var(--wds-space-2); }
+.brand { display: inline-flex; align-items: center; gap: var(--wds-space-2); color: var(--wds-text); font-weight: var(--wds-weight-bold); text-decoration: none; }
+.mark { inline-size: var(--wds-space-8); block-size: var(--wds-space-8); border-radius: var(--wds-radius-md); background: var(--wds-accent-bg); display: grid; align-content: center; gap: 2px; padding-inline: var(--wds-space-2); }
+.mark i { display: block; block-size: 3px; border-radius: var(--wds-radius-full); background: var(--wds-on-accent); }
+.mark i:nth-child(2) { inline-size: 74%; }
+.mark i:nth-child(3) { inline-size: 48%; }
+.nav { display: flex; gap: var(--wds-space-5); flex-wrap: wrap; }
+.nav a { text-decoration: none; font-size: var(--wds-text-md); font-weight: var(--wds-weight-semibold); }
+.hero { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(15rem, .75fr); align-items: center; gap: clamp(var(--wds-space-6), 6vw, var(--wds-space-16)); padding-block: clamp(var(--wds-space-10), 8vw, 6.5rem); }
+.hero h1 { margin: 0; max-width: 18ch; font-size: clamp(2.3rem, 5vw, 4.6rem); line-height: 1.04; letter-spacing: -.045em; }
+.hero p { color: var(--wds-text-secondary); max-width: 49ch; margin: var(--wds-space-4) 0 var(--wds-space-6); }
+.hero-sample { background: var(--wds-accent-subtle); padding: clamp(var(--wds-space-3), 3vw, var(--wds-space-8)); border: var(--wds-border-width) solid var(--wds-border); border-radius: var(--wds-radius-xl); }
+.sample-title { justify-content: space-between; }
+.sample-row { display: flex; justify-content: space-between; color: var(--wds-text-secondary); }
+.body { display: grid; gap: var(--wds-space-12); padding-block-end: var(--wds-space-12); }
+section { scroll-margin-top: var(--wds-space-4); }
+section h2 { margin: 0 0 var(--wds-space-3); font-size: var(--wds-text-2xl); }
+.section-copy { margin: 0 0 var(--wds-space-4); color: var(--wds-text-secondary); }
+.swatches { display: grid; gap: var(--wds-space-3); grid-template-columns: repeat(auto-fit, minmax(min(100%, 7.5rem), 1fr)); }
+.swatch-card { min-inline-size: 0; display: grid; gap: var(--wds-space-1); padding: var(--wds-space-2); border: var(--wds-border-width) solid var(--wds-border); border-radius: var(--wds-radius-lg); background: var(--wds-surface); font-size: var(--wds-text-sm); }
+.swatch { min-block-size: var(--wds-hit-lg); border: var(--wds-border-width) solid var(--wds-border); border-radius: var(--wds-radius-md); }
+.swatch-card code { overflow-wrap: anywhere; color: var(--wds-text-muted); font: var(--wds-text-xs)/var(--wds-line-body) var(--wds-font-mono); }
+.examples { --wds-grid-min: 22rem; }
+.examples h3 { margin: 0 0 var(--wds-space-4); line-height: var(--wds-line-tight); font-size: var(--wds-text-lg); }
+.choices { padding: 0; border: 0; margin: 0; }
+.choices legend { font-weight: var(--wds-weight-semibold); padding: 0; }
+.example-skeleton { max-inline-size: 65%; }
+.dialog-copy { margin: 0; }
+footer { border-block-start: var(--wds-border-width) solid var(--wds-border); background: var(--wds-surface); }
+.footer { display: flex; justify-content: space-between; padding-block: var(--wds-space-4); color: var(--wds-text-muted); font-size: var(--wds-text-sm); }
+@media (max-width: 44rem) {
+  .hero { grid-template-columns: minmax(0, 1fr); }
+  .nav { order: 3; inline-size: 100%; }
+  .masthead-inner { padding-block: var(--wds-space-3); }
+}

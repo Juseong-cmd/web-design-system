@@ -1,0 +1,30 @@
+{
+  "name": "@juseong-cmd/web-design-system",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Framework-independent design tokens and accessible React UI for web services",
+  "repository": "https://github.com/Juseong-cmd/web-design-system",
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" },
+    "./tokens.css": "./src/tokens.css",
+    "./styles.css": "./src/styles.css"
+  },
+  "files": ["dist", "src/tokens.css", "src/styles.css"],
+  "sideEffects": ["**/*.css"],
+  "engines": { "node": ">=22" },
+  "peerDependencies": { "react": "^18.3.0 || ^19.0.0" },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node demo/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "test:browser": "node tests/browser.mjs",
+    "prepack": "tsc -p tsconfig.json"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.3",
+    "esbuild": "0.27.0",
+    "playwright": "1.65.1",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "typescript": "5.5.4"
+  }
+}
